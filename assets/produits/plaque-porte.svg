@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a161c"/><stop offset=".55" stop-color="#05090c"/><stop offset="1" stop-color="#020405"/></linearGradient>
+<radialGradient id="spot" cx=".5" cy=".55" r=".55"><stop offset="0" stop-color="#12303a" stop-opacity=".9"/><stop offset="1" stop-color="#05090c" stop-opacity="0"/></radialGradient>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fd6f5"/><stop offset="1" stop-color="#86f01c"/></linearGradient>
+<linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fd6f5"/><stop offset="1" stop-color="#86f01c"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset=".5" stop-color="#9ea7ae"/><stop offset="1" stop-color="#dfe4e8"/></linearGradient>
+<linearGradient id="fillc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fd6f5" stop-opacity=".22"/><stop offset="1" stop-color="#86f01c" stop-opacity=".08"/></linearGradient>
+<linearGradient id="st1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fd6f5" stop-opacity="0"/><stop offset=".5" stop-color="#1fd6f5"/><stop offset="1" stop-color="#1fd6f5" stop-opacity="0"/></linearGradient>
+<linearGradient id="st2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86f01c" stop-opacity="0"/><stop offset=".5" stop-color="#86f01c"/><stop offset="1" stop-color="#86f01c" stop-opacity="0"/></linearGradient>
+<radialGradient id="flare"><stop offset="0" stop-color="#ffffff"/><stop offset=".25" stop-color="#e9ff9a"/><stop offset="1" stop-color="#86f01c" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="600" height="450" fill="url(#bg)"/>
+<rect width="600" height="450" fill="url(#spot)"/>
+<line x1="120" y1="0" x2="-140" y2="450" stroke="url(#st2)" stroke-width="1.2" opacity="0.55"/><line x1="210" y1="0" x2="-50" y2="450" stroke="url(#st1)" stroke-width="0.6" opacity="0.35"/><line x1="520" y1="0" x2="260" y2="450" stroke="url(#st2)" stroke-width="1.4" opacity="0.5"/><line x1="610" y1="0" x2="350" y2="450" stroke="url(#st1)" stroke-width="0.7" opacity="0.4"/><line x1="700" y1="0" x2="440" y2="450" stroke="url(#st2)" stroke-width="1" opacity="0.3"/>
+<ellipse cx="300" cy="385" rx="190" ry="22" fill="#1fd6f5" opacity=".10" filter="url(#soft)"/>
+<ellipse cx="300" cy="385" rx="170" ry="16" fill="none" stroke="url(#g)" stroke-width="1.2" opacity=".45"/>
+<rect x="115" y="160" width="370" height="170" rx="22" fill="url(#fillc)" stroke="url(#g)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+<rect x="132" y="177" width="336" height="136" rx="12" fill="none" stroke="url(#g)" stroke-width="1.3" stroke-linecap="round" opacity=".55"/>
+<circle cx="140" cy="245" r="6" fill="url(#silver)"/><circle cx="460" cy="245" r="6" fill="url(#silver)"/>
+<text x="300" y="258" text-anchor="middle" font-size="54" font-family="'Arial Black', Arial, sans-serif" font-weight="900" font-style="italic" fill="url(#silver)">ATELIER</text>
+<line x1="190" y1="285" x2="410" y2="285" stroke="url(#g)" stroke-width="2" filter="url(#glow)"/>
+<text x="300" y="210" text-anchor="middle" font-size="15" font-family="Arial, sans-serif" letter-spacing="7" fill="#1fd6f5">BIENVENUE</text>
+<g filter="url(#glow)">
+<rect x="388" y="-10" width="44" height="50" rx="6" fill="url(#silver)" opacity=".95"/>
+<rect x="396" y="36" width="28" height="24" rx="4" fill="url(#silver)"/>
+<path d="M401 60 L419 60 L413 80 L407 80Z" fill="#8d969d"/>
+<line x1="410" y1="80" x2="410" y2="200" stroke="#86f01c" stroke-width="3"/>
+<line x1="410" y1="200" x2="370.6" y2="176.3" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/><line x1="410" y1="200" x2="390.0" y2="172.5" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/><line x1="410" y1="200" x2="398.2" y2="149.4" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/><line x1="410" y1="200" x2="424.5" y2="162.7" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/><line x1="410" y1="200" x2="449.0" y2="159.8" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/><line x1="410" y1="200" x2="437.6" y2="188.3" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/><line x1="410" y1="200" x2="382.3" y2="196.0" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/><line x1="410" y1="200" x2="453.8" y2="195.6" stroke="#e9ff9a" stroke-width="1.4" opacity=".85"/>
+<circle cx="410" cy="200" r="16" fill="url(#flare)"/>
+</g>
+</svg>

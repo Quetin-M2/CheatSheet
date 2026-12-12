@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RST3D — Impression 3D &amp; gravure laser</title>
+  <meta name="description" content="RST3D : objets imprimés en 3D et gravure laser personnalisée. Boutique en ligne, créations sur mesure et paiement sécurisé par PayPal ou carte bancaire.">
+  <meta name="theme-color" content="#04080a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RST3D — Impression 3D & gravure laser">
+  <meta property="og:description" content="Objets imprimés en 3D et gravure laser personnalisée. Commandez en ligne.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/exo2-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <!-- Icônes (Lucide, licence ISC) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+      <symbol id="i-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#presentation" class="brand" aria-label="RST3D — accueil">
+        <span class="brand-r">R</span><span class="brand-st">ST</span><span class="brand-3d">3D</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#presentation" data-route="presentation"><svg class="icon"><use href="#i-home"/></svg><span>Présentation</span></a>
+        <a href="#galerie" data-route="galerie"><svg class="icon"><use href="#i-image"/></svg><span>Galerie</span></a>
+        <a href="#commandes" data-route="commandes"><svg class="icon"><use href="#i-clipboard"/></svg><span>Commandes</span></a>
+        <a href="#paiement" data-route="paiement"><svg class="icon"><use href="#i-card"/></svg><span>Paiement</span><b class="cart-count nav-count" hidden>0</b></a>
+      </nav>
+
+      <a href="#paiement" class="cart-link" aria-label="Voir le panier">
+        <svg class="icon"><use href="#i-cart"/></svg>
+        <span class="cart-link-total" data-cart-total></span>
+        <b class="cart-count" hidden>0</b>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <noscript><p class="noscript">JavaScript est désactivé : la boutique et le paiement nécessitent JavaScript pour fonctionner.</p></noscript>
+
+    <!-- =================================================================== PRÉSENTATION -->
+    <section id="presentation" class="page" data-page data-title="Impression 3D & gravure laser">
+      <div class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow">Impression 3D · Gravure laser · Sur mesure</p>
+            <h1 tabindex="-1">Vos idées, <span class="txt-cyan">imprimées</span> et <span class="txt-green">gravées</span> avec précision.</h1>
+            <p class="lead">RST3D fabrique des objets uniques&nbsp;: décoration, cadeaux personnalisés, pièces techniques et gravures sur bois, cuir ou acrylique. Choisissez un article de la boutique ou demandez une création sur mesure.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#commandes">Commander <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-ghost" href="#galerie">Voir la galerie</a>
+            </div>
+            <ul class="hero-points">
+              <li><svg class="icon"><use href="#i-shield"/></svg>Paiement sécurisé</li>
+              <li><svg class="icon"><use href="#i-pen"/></svg>Personnalisable</li>
+              <li><svg class="icon"><use href="#i-truck"/></svg>Livraison ou retrait</li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <img src="assets/img/logo-1600.jpg" srcset="assets/img/logo-800.jpg 800w, assets/img/logo-1600.jpg 1600w" sizes="(min-width: 960px) 560px, 100vw" width="1600" height="900" alt="Logo RST3D — Gravure laser" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="section-head">
+          <p class="eyebrow">Nos savoir-faire</p>
+          <h2>De l'idée à l'objet fini</h2>
+        </div>
+        <div class="features">
+          <article class="feature card">
+            <span class="feature-icon"><svg class="icon"><use href="#i-cube"/></svg></span>
+            <h3>Impression 3D</h3>
+            <p>Objets en PLA, PETG ou TPU, du petit accessoire à la pièce technique. Plusieurs couleurs et finitions au choix.</p>
+          </article>
+          <article class="feature card">
+            <span class="feature-icon green"><svg class="icon"><use href="#i-zap"/></svg></span>
+            <h3>Gravure laser</h3>
+            <p>Gravure précise sur bois, cuir, carton, acrylique ou métal anodisé&nbsp;: textes, logos, photos et motifs.</p>
+          </article>
+          <article class="feature card">
+            <span class="feature-icon"><svg class="icon"><use href="#i-pen"/></svg></span>
+            <h3>Sur mesure</h3>
+            <p>Une idée, un croquis ou un fichier 3D&nbsp;? Nous vous accompagnons de la conception à la fabrication.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="section-head">
+          <p class="eyebrow">Simple et rapide</p>
+          <h2>Comment commander&nbsp;?</h2>
+        </div>
+        <ol class="steps">
+          <li class="card"><b>1</b><h3>Choisissez</h3><p>Un article de la boutique, ou décrivez votre projet sur mesure.</p></li>
+          <li class="card"><b>2</b><h3>Personnalisez</h3><p>Couleur, taille, matière, texte à graver&nbsp;: c'est vous qui décidez.</p></li>
+          <li class="card"><b>3</b><h3>Payez en sécurité</h3><p>Par PayPal ou carte bancaire, sans créer de compte.</p></li>
+          <li class="card"><b>4</b><h3>Recevez</h3><p>Fabrication en <span data-config="delaiFabrication">quelques jours</span>, puis livraison ou retrait.</p></li>
+        </ol>
+      </div>
+
+      <div class="container section">
+        <div class="section-head row">
+          <div>
+            <p class="eyebrow">À la une</p>
+            <h2>Dernières créations</h2>
+          </div>
+          <a class="link-arrow" href="#galerie">Toute la galerie <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="gallery-grid" id="home-gallery"></div>
+      </div>
+
+      <div class="container section">
+        <div class="cta-band">
+          <div>
+            <h2>Un projet personnalisé&nbsp;?</h2>
+            <p>Décrivez votre idée&nbsp;: nous vous répondons avec un devis gratuit et sans engagement.</p>
+          </div>
+          <a class="btn btn-primary" href="#devis">Demander un devis <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="section-head">
+          <p class="eyebrow">Matériaux</p>
+          <h2>Ce que nous travaillons</h2>
+        </div>
+        <ul class="chips">
+          <li>PLA</li><li>PETG</li><li>TPU (souple)</li><li>PLA effet bois</li><li>PLA translucide</li>
+          <li class="g">Bois</li><li class="g">Cuir</li><li class="g">Acrylique</li><li class="g">Ardoise</li><li class="g">Métal anodisé</li><li class="g">Carton</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =================================================================== GALERIE -->
+    <section id="galerie" class="page" data-page data-title="Galerie">
+      <div class="container section">
+        <header class="page-head">
+          <p class="eyebrow">Réalisations</p>
+          <h1 tabindex="-1">Galerie</h1>
+          <p>Un aperçu de nos créations. Touchez une photo pour l'agrandir et la commander.</p>
+        </header>
+        <div class="filters" data-filters="gallery" role="group" aria-label="Filtrer par catégorie"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== COMMANDES -->
+    <section id="commandes" class="page" data-page data-title="Commandes">
+      <div class="container section">
+        <header class="page-head">
+          <p class="eyebrow">Boutique</p>
+          <h1 tabindex="-1">Commandes</h1>
+          <p>Ajoutez des articles à votre panier, ou <a href="#devis">demandez une création sur mesure</a>.</p>
+        </header>
+        <div class="filters" data-filters="shop" role="group" aria-label="Filtrer par catégorie"></div>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+
+      <div class="container section" id="devis">
+        <div class="devis">
+          <div class="devis-intro">
+            <p class="eyebrow">Sur mesure</p>
+            <h2>Demande de devis</h2>
+            <p>Décrivez votre projet&nbsp;: objet à imprimer, texte ou logo à graver, quantité… Nous vous répondons rapidement avec un prix et un délai.</p>
+            <ul class="ticks">
+              <li><svg class="icon"><use href="#i-check"/></svg>Devis gratuit et sans engagement</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Fichiers acceptés&nbsp;: STL, STEP, OBJ, SVG, PNG, JPG</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Vous pourrez nous envoyer vos fichiers en réponse à notre email</li>
+            </ul>
+          </div>
+
+          <form id="devis-form" class="card form" novalidate>
+            <div class="form-grid">
+              <label class="field">Nom et prénom *
+                <input name="nom" autocomplete="name" required maxlength="80">
+              </label>
+              <label class="field">Email *
+                <input name="email" type="email" autocomplete="email" required maxlength="120">
+              </label>
+              <label class="field">Téléphone
+                <input name="telephone" type="tel" autocomplete="tel" maxlength="30">
+              </label>
+              <label class="field">Type de projet *
+                <select name="type" required>
+                  <option value="">Choisir…</option>
+                  <option>Impression 3D</option>
+                  <option>Gravure laser</option>
+                  <option>Impression 3D + gravure</option>
+                  <option>Je ne sais pas encore</option>
+                </select>
+              </label>
+              <label class="field">Matière / support souhaité
+                <input name="matiere" placeholder="ex : PLA noir, bois, cuir…" maxlength="80">
+              </label>
+              <label class="field">Dimensions approximatives
+                <input name="dimensions" placeholder="ex : 10 × 5 × 3 cm" maxlength="80">
+              </label>
+              <label class="field">Quantité
+                <input name="quantite" type="number" min="1" max="10000" value="1" inputmode="numeric">
+              </label>
+              <label class="field">Pour quand&nbsp;?
+                <input name="date" type="date">
+              </label>
+              <label class="field full">Description du projet *
+                <textarea name="description" rows="5" required maxlength="2000" placeholder="Décrivez votre idée, l'usage de l'objet, le texte à graver…"></textarea>
+              </label>
+              <label class="hp" aria-hidden="true">Ne pas remplir <input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+              <label class="check full">
+                <input type="checkbox" name="rgpd" required>
+                <span>J'accepte que mes informations soient utilisées pour traiter ma demande (voir <a href="#mentions-legales">données personnelles</a>). *</span>
+              </label>
+            </div>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+            <button class="btn btn-primary btn-block" type="submit">Envoyer ma demande</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== PAIEMENT -->
+    <section id="paiement" class="page" data-page data-title="Panier & paiement">
+      <div class="container section">
+        <header class="page-head">
+          <p class="eyebrow">Paiement sécurisé</p>
+          <h1 tabindex="-1">Panier &amp; paiement</h1>
+        </header>
+
+        <div class="test-banner" id="test-banner" hidden>
+          <strong>Mode test&nbsp;:</strong> PayPal fonctionne en bac à sable, aucun paiement réel n'est effectué.
+        </div>
+
+        <div class="empty card" id="cart-empty" hidden>
+          <svg class="icon"><use href="#i-cart"/></svg>
+          <h2>Votre panier est vide</h2>
+          <p>Parcourez la boutique pour ajouter des articles.</p>
+          <a class="btn btn-primary" href="#commandes">Voir la boutique</a>
+        </div>
+
+        <div class="checkout" id="checkout" hidden>
+          <div class="checkout-main">
+            <div class="card">
+              <h2 class="card-title">Votre panier</h2>
+              <ul class="cart-lines" id="cart-lines"></ul>
+            </div>
+
+            <div class="card">
+              <h2 class="card-title">Mode de livraison</h2>
+              <div class="delivery" id="delivery"></div>
+            </div>
+
+            <div class="card">
+              <label class="field">
+                <span class="card-title-sm">Message pour l'atelier (facultatif)</span>
+                <textarea id="order-note" rows="3" maxlength="300" placeholder="Précisions sur la personnalisation, date souhaitée…"></textarea>
+              </label>
+            </div>
+          </div>
+
+          <aside class="checkout-side">
+            <div class="card summary">
+              <h2 class="card-title">Récapitulatif</h2>
+              <dl class="totals">
+                <div><dt>Sous-total</dt><dd id="t-sub"></dd></div>
+                <div><dt>Livraison</dt><dd id="t-ship"></dd></div>
+                <div class="total"><dt>Total TTC</dt><dd id="t-total"></dd></div>
+              </dl>
+              <p class="free-hint" id="free-hint" hidden></p>
+
+              <label class="check cgv">
+                <input type="checkbox" id="cgv-ok">
+                <span>J'ai lu et j'accepte les <a href="#cgv">conditions générales de vente</a>.</span>
+              </label>
+
+              <div class="pay-box">
+                <p class="pay-title"><svg class="icon"><use href="#i-shield"/></svg>PayPal ou carte bancaire</p>
+                <div id="paypal-buttons"></div>
+                <p class="pay-status" id="pay-status" role="status" aria-live="polite"></p>
+              </div>
+
+              <details class="alt-pay" id="alt-pay" hidden>
+                <summary>Payer autrement (virement, espèces au retrait)</summary>
+                <form id="alt-form" class="form" novalidate>
+                  <p class="small">Envoyez-nous votre commande&nbsp;: nous vous recontactons pour confirmer le paiement et la livraison.</p>
+                  <label class="field">Nom et prénom *<input name="nom" autocomplete="name" required maxlength="80"></label>
+                  <label class="field">Email *<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+                  <label class="field">Téléphone<input name="telephone" type="tel" autocomplete="tel" maxlength="30"></label>
+                  <label class="field" data-needs-address>Adresse de livraison *<textarea name="adresse" rows="3" autocomplete="street-address" maxlength="300"></textarea></label>
+                  <label class="field">Paiement souhaité
+                    <select name="paiement">
+                      <option>Virement bancaire</option>
+                      <option>Espèces au retrait</option>
+                      <option>Autre (à préciser dans le message)</option>
+                    </select>
+                  </label>
+                  <p class="form-msg" role="status" aria-live="polite"></p>
+                  <button class="btn btn-ghost btn-block" type="submit">Envoyer ma commande</button>
+                </form>
+              </details>
+
+              <ul class="reassure">
+                <li><svg class="icon"><use href="#i-shield"/></svg><span>Paiement chiffré, traité par PayPal&nbsp;: nous ne voyons jamais vos coordonnées bancaires.</span></li>
+                <li><svg class="icon"><use href="#i-truck"/></svg><span>Fabrication&nbsp;: <span data-config="delaiFabrication"></span>.</span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <div class="success card" id="order-success" hidden tabindex="-1">
+          <svg class="icon"><use href="#i-check"/></svg>
+          <h2>Merci pour votre commande&nbsp;!</h2>
+          <p class="success-ref"></p>
+          <p class="success-text"></p>
+          <a class="btn btn-primary" href="#presentation">Retour à l'accueil</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== MENTIONS LÉGALES -->
+    <section id="mentions-legales" class="page legal" data-page data-title="Mentions légales">
+      <div class="container section narrow">
+        <header class="page-head">
+          <h1 tabindex="-1">Mentions légales</h1>
+          <p class="small">Les éléments <span class="todo">surlignés</span> sont à compléter avant la mise en ligne.</p>
+        </header>
+        <h2>Éditeur du site</h2>
+        <p><span class="todo">[Nom et prénom ou raison sociale]</span> — <span class="todo">[Statut : micro-entreprise, EI, SAS…]</span><br>
+          SIRET&nbsp;: <span class="todo">[numéro SIRET]</span><br>
+          Adresse&nbsp;: <span class="todo">[adresse]</span><br>
+          Email&nbsp;: <a data-config-mail></a><br>
+          Directeur de la publication&nbsp;: <span class="todo">[nom]</span></p>
+        <h2>Hébergement</h2>
+        <p><span class="todo">[Nom de l'hébergeur, adresse et téléphone — ex : GitHub Inc., 88 Colin P. Kelly Jr St, San Francisco, CA 94107, USA]</span></p>
+        <h2>Propriété intellectuelle</h2>
+        <p>Les textes, photos, logos et créations présentés sur ce site sont la propriété de RST3D, sauf mention contraire. Toute reproduction sans autorisation est interdite.</p>
+        <h2>Données personnelles</h2>
+        <p>Les informations transmises via les formulaires (nom, email, téléphone, adresse) servent uniquement à traiter vos demandes et commandes. Elles ne sont ni vendues ni cédées à des tiers, à l'exception des prestataires nécessaires (paiement PayPal, transporteur). Elles sont conservées pendant la durée nécessaire à la relation commerciale et aux obligations comptables.</p>
+        <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression de vos données&nbsp;: écrivez à <a data-config-mail></a>. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+        <h2>Cookies</h2>
+        <p>Ce site n'utilise pas de cookie publicitaire ni de mesure d'audience. Votre panier est enregistré uniquement dans votre navigateur. Le module de paiement PayPal peut déposer ses propres cookies, nécessaires au paiement.</p>
+      </div>
+    </section>
+
+    <!-- =================================================================== CGV -->
+    <section id="cgv" class="page legal" data-page data-title="Conditions générales de vente">
+      <div class="container section narrow">
+        <header class="page-head">
+          <h1 tabindex="-1">Conditions générales de vente</h1>
+          <p class="small">Modèle à adapter à votre activité. Les éléments <span class="todo">surlignés</span> sont à compléter.</p>
+        </header>
+        <h2>1. Objet</h2>
+        <p>Les présentes conditions régissent les ventes conclues sur ce site entre <span class="todo">[raison sociale, SIRET]</span> («&nbsp;RST3D&nbsp;») et tout client consommateur.</p>
+        <h2>2. Produits</h2>
+        <p>Les objets sont fabriqués à la commande par impression 3D ou gravure laser. Les photos sont non contractuelles&nbsp;: de légères variations de teinte ou d'aspect (stries d'impression, veinage du bois) font partie du caractère artisanal des produits.</p>
+        <h2>3. Prix</h2>
+        <p>Les prix sont indiqués en euros, toutes taxes comprises <span class="todo">[ou : «&nbsp;TVA non applicable, article 293 B du CGI&nbsp;» si vous êtes en franchise de TVA]</span>. Les frais de livraison sont indiqués avant le paiement.</p>
+        <h2>4. Commande et paiement</h2>
+        <p>La commande est validée après acceptation des présentes conditions et paiement complet par PayPal ou carte bancaire (via PayPal), ou, pour les autres moyens de paiement, après confirmation par RST3D. Un récapitulatif est envoyé par email.</p>
+        <h2>5. Fabrication et livraison</h2>
+        <p>Délai de fabrication indicatif&nbsp;: <span data-config="delaiFabrication"></span>, auquel s'ajoute le délai de livraison. Livraison en <span class="todo">[zones desservies]</span>. En cas de colis endommagé, émettez des réserves auprès du transporteur et contactez-nous sous 48&nbsp;h.</p>
+        <h2>6. Droit de rétractation</h2>
+        <p>Pour les articles standards, vous disposez de 14 jours après réception pour vous rétracter (article L221-18 du Code de la consommation)&nbsp;; les frais de retour sont à votre charge. Conformément à l'article L221-28 3°, <strong>le droit de rétractation ne s'applique pas aux articles personnalisés</strong> (texte gravé, dimensions ou couleurs sur mesure, créations sur devis).</p>
+        <h2>7. Garanties</h2>
+        <p>Les produits bénéficient de la garantie légale de conformité (articles L217-3 et suivants du Code de la consommation) et de la garantie contre les vices cachés (articles 1641 et suivants du Code civil).</p>
+        <h2>8. Médiation et litiges</h2>
+        <p>En cas de litige, contactez-nous d'abord à <a data-config-mail></a>. Vous pouvez recourir gratuitement au médiateur de la consommation&nbsp;: <span class="todo">[nom et site du médiateur]</span>. Droit applicable&nbsp;: droit français.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#presentation" class="brand" aria-label="RST3D — accueil"><span class="brand-r">R</span><span class="brand-st">ST</span><span class="brand-3d">3D</span></a>
+        <p data-config="slogan"></p>
+      </div>
+      <nav class="footer-nav" aria-label="Liens du pied de page">
+        <a href="#presentation">Présentation</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#commandes">Commandes</a>
+        <a href="#devis">Devis sur mesure</a>
+        <a href="#paiement">Panier</a>
+      </nav>
+      <div class="footer-contact" id="footer-contact"></div>
+    </div>
+    <div class="container footer-legal">
+      <p>© <span id="year"></span> RST3D — Tous droits réservés</p>
+      <p><a href="#mentions-legales">Mentions légales</a> · <a href="#cgv">CGV</a></p>
+    </div>
+  </footer>
+
+  <!-- Fiche produit -->
+  <dialog class="modal" id="product-dialog" aria-labelledby="pd-title">
+    <button class="modal-close" type="button" aria-label="Fermer" data-close><svg class="icon"><use href="#i-x"/></svg></button>
+    <div class="pd" id="pd-content"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/produits.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
